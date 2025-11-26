@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import '../services/api_service.dart';
 import '../models/category_model.dart';
-import '../widgets/category_grid.dart'; // Import your refactored Grid
+import '../widgets/category_grid.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
